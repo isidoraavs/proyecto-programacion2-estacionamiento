@@ -358,9 +358,12 @@ class AplicacionEstacionamiento:
             mensaje = accion()
         except ValueError as error:
             self._mostrar_estado(str(error), error=True)
+            messagebox.showerror("Revisa los datos", str(error), parent=self.root)
             return
         except Exception:
-            self._mostrar_estado("No se pudo completar la operación. Intenta nuevamente; si continúa, cierra y vuelve a abrir la aplicación.", error=True)
+            mensaje = "No se pudo completar la operación. Intenta nuevamente; si continúa, cierra y vuelve a abrir la aplicación."
+            self._mostrar_estado(mensaje, error=True)
+            messagebox.showerror("No se pudo completar", mensaje, parent=self.root)
             return
         if mensaje is None:
             return
