@@ -218,7 +218,7 @@ class ServicioEstacionamiento:
         with self.Sesion() as sesion:
             pagos = [self._pago_dict(p) for p in sesion.scalars(
                 select(PagoORM).order_by(PagoORM.fecha_pago.desc(), PagoORM.id.desc())).all()]
-        return filtrar_pagos(pagos, patente, desde, hasta, modalidad)
+        return filtrar_pagos(pagos, patente, desde, hasta, modalidad or None)
 
     def listar_suscripciones(self, patente="", referencia=None):
         referencia = fecha_local(referencia)
