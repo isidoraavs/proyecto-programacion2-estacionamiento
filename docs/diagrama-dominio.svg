@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="778" height="355" preserveAspectRatio="xMinYMin meet" viewBox="0 0 778 355" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="778" height="355"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-355)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="12" y="197" width="210" height="91" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="12" y="263" width="210" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="96.16259765625" y="271" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,542) scale(1,-1)">Vehiculo</text>
+			<text x="20" y="249" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,498) scale(1,-1)">- __patente: str</text>
+			<text x="20" y="237" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,474) scale(1,-1)">- __responsable: str</text>
+			<text x="20" y="225" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,450) scale(1,-1)">- __telefono: str</text>
+			<text x="20" y="213" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,426) scale(1,-1)">- __correo: str</text>
+			<text x="20" y="201" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,402) scale(1,-1)">+ propiedades validadas (get/set)</text>
+			<rect x="272" y="203" width="240" height="88" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="272" y="254" width="240" height="37" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="368.427734375" y="280" style="font-family: Arial-Italic; font-size: 8px;fill: rgb(34%,41%,46%); stroke:none;" transform="translate(0,560) scale(1,-1)">&lt;&lt;abstract&gt;&gt;</text>
+			<text x="352.55908203125" y="267" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,534) scale(1,-1)">ModalidadCobro</text>
+			<text x="280" y="240" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,480) scale(1,-1)">- __tarifa: int</text>
+			<text x="280" y="228" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,456) scale(1,-1)">+ tarifa: int (get/set)</text>
+			<path d="M 272,221 L 512,221 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="280" y="207" style="font-family: Arial-Italic; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,414) scale(1,-1)">+ calcular_importe(ingreso, salida): int</text>
+			<rect x="558" y="221" width="208" height="76" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="558" y="272" width="208" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="602.53466796875" y="280" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,560) scale(1,-1)">ServicioEstacionamiento</text>
+			<text x="566" y="258" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,516) scale(1,-1)">- __tarifas: dict</text>
+			<path d="M 558,251 L 766,251 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="566" y="237" style="font-family: Arial; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,474) scale(1,-1)">+ registrar_salida(patente, fecha)</text>
+			<text x="566" y="225" style="font-family: Arial; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,450) scale(1,-1)">+ contratar_suscripcion(...)</text>
+			<rect x="12" y="62" width="234" height="43" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="12" y="80" width="234" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="89.56396484375" y="88" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,176) scale(1,-1)">CobroPorMinuto</text>
+			<text x="20" y="66" style="font-family: Arial; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,132) scale(1,-1)">+ calcular_importe(...): int</text>
+			<rect x="272" y="62" width="234" height="43" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="272" y="80" width="234" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="360.11083984375" y="88" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,176) scale(1,-1)">CobroDiario</text>
+			<text x="280" y="66" style="font-family: Arial; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,132) scale(1,-1)">+ calcular_importe(...): int</text>
+			<rect x="532" y="62" width="234" height="55" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="532" y="92" width="234" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="614.27587890625" y="100" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,200) scale(1,-1)">CobroMensual</text>
+			<text x="540" y="78" style="font-family: Arial; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,156) scale(1,-1)">+ importe_contratacion: int</text>
+			<text x="540" y="66" style="font-family: Arial; font-size: 8.4px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,132) scale(1,-1)">+ calcular_importe(...): int</text>
+			<path d="M 129,105 L 129,175 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 129,175 L 392,175 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 392,175 L 392,194 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 389,105 L 389,175 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 389,175 L 392,175 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 392,175 L 392,194 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 649,117 L 649,175 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 649,175 L 392,175 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 392,175 L 392,194 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="392 203, 387 194, 397 194" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 558,260 L 517,260 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; stroke-dasharray: 4, 3;"/>
+			<path d="M 525,264 L 517,260 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 517,260 L 525,256 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="528.147705078125" y="273" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,546) scale(1,-1)">usa</text>
+			<text x="244.902587890625" y="24" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,48) scale(1,-1)">Misma llamada calcular_importe; cada subclase conserva su regla de cobro.</text>
+		</g>
+	</g>
+</svg>

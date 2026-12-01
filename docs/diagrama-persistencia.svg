@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="778" height="410" preserveAspectRatio="xMinYMin meet" viewBox="0 0 778 410" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="778" height="410"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-410)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="12" y="235" width="218" height="91" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="12" y="301" width="218" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="88.49755859375" y="309" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,618) scale(1,-1)">VehiculoORM</text>
+			<text x="20" y="287" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,574) scale(1,-1)">+ id: int [PK]</text>
+			<text x="20" y="275" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,550) scale(1,-1)">+ patente: str [UNIQUE]</text>
+			<text x="20" y="263" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,526) scale(1,-1)">+ responsable: str</text>
+			<text x="20" y="251" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,502) scale(1,-1)">+ telefono: str</text>
+			<text x="20" y="239" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,478) scale(1,-1)">+ correo: str</text>
+			<rect x="296" y="235" width="220" height="91" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="296" y="301" width="220" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="365.716796875" y="309" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,618) scale(1,-1)">SuscripcionORM</text>
+			<text x="304" y="287" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,574) scale(1,-1)">+ id: int [PK]</text>
+			<text x="304" y="275" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,550) scale(1,-1)">+ vehiculo_id: int [FK]</text>
+			<text x="304" y="263" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,526) scale(1,-1)">+ inicio: datetime</text>
+			<text x="304" y="251" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,502) scale(1,-1)">+ fin: datetime</text>
+			<text x="304" y="239" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,478) scale(1,-1)">+ monto: int</text>
+			<rect x="12" y="35" width="218" height="127" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="12" y="137" width="218" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="91.54931640625" y="145" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,290) scale(1,-1)">EstadiaORM</text>
+			<text x="20" y="123" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,246) scale(1,-1)">+ id: int [PK]</text>
+			<text x="20" y="111" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,222) scale(1,-1)">+ vehiculo_id: int [FK]</text>
+			<text x="20" y="99" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,198) scale(1,-1)">+ ingreso: datetime</text>
+			<text x="20" y="87" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,174) scale(1,-1)">+ salida: datetime opcional</text>
+			<text x="20" y="75" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,150) scale(1,-1)">+ modalidad: str</text>
+			<text x="20" y="63" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,126) scale(1,-1)">+ tarifa: int</text>
+			<text x="20" y="51" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,102) scale(1,-1)">+ importe: int opcional</text>
+			<text x="20" y="39" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,78) scale(1,-1)">+ suscripcion_id: int [FK] opcional</text>
+			<rect x="554" y="64" width="212" height="103" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="554" y="142" width="212" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="636.11083984375" y="150" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,300) scale(1,-1)">PagoORM</text>
+			<text x="562" y="128" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,256) scale(1,-1)">+ id: int [PK]</text>
+			<text x="562" y="116" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,232) scale(1,-1)">+ fecha_pago: datetime</text>
+			<text x="562" y="104" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,208) scale(1,-1)">+ modalidad: str</text>
+			<text x="562" y="92" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,184) scale(1,-1)">+ monto: int</text>
+			<text x="562" y="80" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,160) scale(1,-1)">+ estadia_id: int [FK, UNIQUE] opc.</text>
+			<text x="562" y="68" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,136) scale(1,-1)">+ suscripcion_id: int [FK, UNIQUE] opc.</text>
+			<rect x="345" y="377" width="122" height="31" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="345" y="383" width="122" height="25" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="394.046875" y="391" style="font-family: Arial-Bold; font-size: 10px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,782) scale(1,-1)">Base</text>
+			<path d="M 121,326 L 121,365 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 121,365 L 406,365 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 406,365 L 406,368 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 406,326 L 406,368 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 230,147 L 260,147 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 260,147 L 260,365 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 260,365 L 406,365 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 766,152 L 774,152 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 774,152 L 774,365 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<path d="M 774,365 L 406,365 Z" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<polygon points="406 377, 401 368, 411 368" style="stroke: rgb(34%,41%,46%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 121,235 L 121,162 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="132" y="225" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,450) scale(1,-1)">1</text>
+			<text x="132" y="167" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,334) scale(1,-1)">0..*</text>
+			<path d="M 230,281 L 296,281 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="238.6363525390625" y="290" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,580) scale(1,-1)">1</text>
+			<text x="274.620849609375" y="290" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,580) scale(1,-1)">0..*</text>
+			<path d="M 406,235 L 406,180 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 406,180 L 200,180 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 200,180 L 200,162 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="419" y="220" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,440) scale(1,-1)">0..1</text>
+			<text x="207" y="169" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,338) scale(1,-1)">0..*</text>
+			<path d="M 230,104 L 554,104 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="248" y="112" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,224) scale(1,-1)">0..1</text>
+			<text x="524.822265625" y="112" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,224) scale(1,-1)">0..1</text>
+			<path d="M 516,281 L 660,281 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 660,281 L 660,167 Z" style="stroke: rgb(13%,41%,45%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="535" y="290" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,580) scale(1,-1)">0..1</text>
+			<text x="673" y="174" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,348) scale(1,-1)">0..1</text>
+			<rect x="294" y="34" width="226" height="48" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,97%); fill-rule: evenodd;"/>
+			<text x="319.8231201171875" y="64" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,128) scale(1,-1)">Cada PagoORM tiene exactamente un origen.</text>
+			<text x="343.216796875" y="49" style="font-family: Arial; font-size: 8.5px;fill: rgb(9%,23%,30%); stroke:none;" transform="translate(0,98) scale(1,-1)">XOR: estadia_id o suscripcion_id.</text>
+		</g>
+	</g>
+</svg>

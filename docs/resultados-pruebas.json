@@ -1,0 +1,152 @@
+{
+  "resumen": {
+    "fecha": "2026-12-01T13:10:14",
+    "total": 48,
+    "aprobadas": 48,
+    "fallos": 0,
+    "errores": 0,
+    "omitidas": 0,
+    "duracion_segundos": 2.471,
+    "comando": ".venv\\Scripts\\python.exe -W error -m unittest discover -v",
+    "entorno": "Python 3.12.10, SQLAlchemy 2.1.9, SQLite local en directorios temporales",
+    "pruebas_aprobadas": [
+      "tests.test_dominio.PruebasFuncionesPuras.test_fechas_invalidas_y_bloques_no_positivos_se_rechazan",
+      "tests.test_dominio.PruebasFuncionesPuras.test_periodo_vacio_no_esta_vigente_ni_se_superpone",
+      "tests.test_dominio.PruebasFuncionesPuras.test_periodos_adyacentes_estan_permitidos",
+      "tests.test_dominio.PruebasFuncionesPuras.test_periodos_con_interseccion_se_detectan",
+      "tests.test_dominio.PruebasFuncionesPuras.test_vigencia_incluye_inicio_y_excluye_fin",
+      "tests.test_dominio.PruebasModalidades.test_calculo_mantiene_precision_en_periodos_largos",
+      "tests.test_dominio.PruebasModalidades.test_contrato_abstracto_no_se_instancia",
+      "tests.test_dominio.PruebasModalidades.test_diaria_cobra_bloques_de_24_horas",
+      "tests.test_dominio.PruebasModalidades.test_mensual_separa_contratacion_y_cobro_de_estadia",
+      "tests.test_dominio.PruebasModalidades.test_minuto_cobra_fracciones_hacia_arriba_con_minimo_uno",
+      "tests.test_dominio.PruebasModalidades.test_mismo_metodo_aplica_polimorfismo",
+      "tests.test_dominio.PruebasModalidades.test_tarifas_invalidas_se_rechazan_en_constructor_y_setter",
+      "tests.test_dominio.PruebasModalidades.test_todas_las_modalidades_rechazan_salida_anterior",
+      "tests.test_dominio.PruebasReportes.test_combina_patente_normalizada_y_modalidad",
+      "tests.test_dominio.PruebasReportes.test_consultas_no_modifican_datos_recibidos",
+      "tests.test_dominio.PruebasReportes.test_filtra_por_fecha_pago_desde_incluido_hasta_excluido",
+      "tests.test_dominio.PruebasReportes.test_rango_vacio_no_incluye_pagos",
+      "tests.test_dominio.PruebasReportes.test_recaudacion_distribuye_pagos_y_mensual_se_cuenta_una_vez",
+      "tests.test_dominio.PruebasReportes.test_rechaza_filtros_incorrectos_e_importes_invalidos",
+      "tests.test_dominio.PruebasReportes.test_reporte_vacio_devuelve_ceros",
+      "tests.test_dominio.PruebasVehiculo.test_getters_devuelven_datos_validados",
+      "tests.test_dominio.PruebasVehiculo.test_normaliza_patentes_equivalentes",
+      "tests.test_dominio.PruebasVehiculo.test_rechaza_patente_vacia_o_con_caracteres_invalidos",
+      "tests.test_dominio.PruebasVehiculo.test_setters_actualizan_datos_y_rechazan_valores_incorrectos",
+      "tests.test_servicios.PruebasServicio.test_24_horas_un_minuto_dos_dias",
+      "tests.test_servicios.PruebasServicio.test_base_refuerza_estadia_activa_duplicada",
+      "tests.test_servicios.PruebasServicio.test_dos_ingresos_concurrentes_solo_uno_es_aceptado",
+      "tests.test_servicios.PruebasServicio.test_ejemplos_idempotentes",
+      "tests.test_servicios.PruebasServicio.test_entrada_sin_vehiculo_y_salida_sin_estadia",
+      "tests.test_servicios.PruebasServicio.test_exactamente_24_horas_un_dia",
+      "tests.test_servicios.PruebasServicio.test_exactamente_en_vencimiento_no_hay_cobertura",
+      "tests.test_servicios.PruebasServicio.test_fechas_y_tarifas_invalidas",
+      "tests.test_servicios.PruebasServicio.test_historial_con_filtros_y_distribucion",
+      "tests.test_servicios.PruebasServicio.test_ingreso_y_salida_por_minuto",
+      "tests.test_servicios.PruebasServicio.test_mensual_se_cuenta_una_vez_en_varias_estadias",
+      "tests.test_servicios.PruebasServicio.test_mensual_vigente_cubre_sin_segundo_pago",
+      "tests.test_servicios.PruebasServicio.test_no_admite_dos_ingresos_activos",
+      "tests.test_servicios.PruebasServicio.test_patente_duplicada_normalizada",
+      "tests.test_servicios.PruebasServicio.test_reabrir_programa_conserva_datos",
+      "tests.test_servicios.PruebasServicio.test_rechaza_suscripciones_superpuestas_permite_adyacentes",
+      "tests.test_servicios.PruebasServicio.test_reporte_filtra_fecha_del_pago_no_inicio_suscripcion",
+      "tests.test_servicios.PruebasServicio.test_salida_anterior_se_rechaza_y_puede_reintentar",
+      "tests.test_servicios.PruebasServicio.test_salida_despues_del_vencimiento_sigue_cubierta",
+      "tests.test_servicios.PruebasServicio.test_salida_y_pago_se_revierten_juntos",
+      "tests.test_servicios.PruebasServicio.test_suscripcion_futura_no_cubre_ingreso_anterior",
+      "tests.test_servicios.PruebasServicio.test_suscripcion_y_pago_se_revierten_juntos",
+      "tests.test_servicios.PruebasServicio.test_tarifa_de_ingreso_se_conserva_si_cambian_valores_futuros",
+      "tests.test_servicios.PruebasServicio.test_un_minuto_diez_segundos_son_dos_minutos"
+    ]
+  },
+  "casos_minimos": [
+    {
+      "id": "V1",
+      "caso": "Ingreso y salida",
+      "esperado": "Visita cerrada, cobro $240 por tres minutos, sin estadía activa.",
+      "obtenido": "La visita cerró y creó un único pago de $240; presentes quedó vacío.",
+      "evidencia": "test_ingreso_y_salida_por_minuto en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V2",
+      "caso": "Un minuto y diez segundos",
+      "esperado": "70 segundos se cobran como dos minutos: $160.",
+      "obtenido": "Duración 70 segundos, monto $160.",
+      "evidencia": "test_un_minuto_diez_segundos_son_dos_minutos en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V3",
+      "caso": "Bloques diarios",
+      "esperado": "24 h: $12.000. 24 h y 1 min: $24.000.",
+      "obtenido": "Ambos importes coinciden con los valores esperados.",
+      "evidencia": "test_exactamente_24_horas_un_dia; test_24_horas_un_minuto_dos_dias en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V4",
+      "caso": "Cobertura mensual",
+      "esperado": "Un pago de $90.000 al contratar; salida cubierta por $0, incluso si vence durante la visita.",
+      "obtenido": "Se aplicó mensual automáticamente, salida $0 y un solo pago mensual; cobertura conservada tras vencer.",
+      "evidencia": "test_mensual_vigente_cubre_sin_segundo_pago; test_salida_despues_del_vencimiento_sigue_cubierta en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V5",
+      "caso": "Suscripción vencida",
+      "esperado": "Al llegar exactamente al término, un ingreso nuevo utiliza la modalidad solicitada.",
+      "obtenido": "El ingreso del día 30 utilizó minuto, sin cobertura mensual.",
+      "evidencia": "test_exactamente_en_vencimiento_no_hay_cobertura en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V6",
+      "caso": "Ingresos duplicados",
+      "esperado": "Un solo ingreso activo por patente, incluso con dos solicitudes concurrentes.",
+      "obtenido": "Se rechazó el duplicado; una solicitud concurrente fue aceptada y la otra rechazada.",
+      "evidencia": "test_no_admite_dos_ingresos_activos; test_dos_ingresos_concurrentes_solo_uno_es_aceptado en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V7",
+      "caso": "Conservación después de reiniciar",
+      "esperado": "La reapertura de una conexión nueva conserva vehículos, estadías, suscripciones, pagos y totales.",
+      "obtenido": "Las seis consultas antes y después de reabrir SQLite fueron idénticas.",
+      "evidencia": "test_reabrir_programa_conserva_datos en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V8",
+      "caso": "Mensual contado una vez",
+      "esperado": "Tres visitas mensuales cubiertas mantienen total $90.000 y un único pago.",
+      "obtenido": "Total $90.000, cantidad de pagos 1 y distribución mensual $90.000.",
+      "evidencia": "test_mensual_se_cuenta_una_vez_en_varias_estadias en tests/test_servicios.py",
+      "estado": "aprobado"
+    },
+    {
+      "id": "V9",
+      "caso": "Datos incorrectos",
+      "esperado": "Rechazar datos inválidos, conservar el estado y permitir reintentar; mostrar el error sin cerrar la interfaz.",
+      "obtenido": "Las validaciones rechazaron fechas, tarifa y patente duplicada; el reintento válido funcionó. La usuaria confirmó que una patente vacía muestra el aviso Revisa los datos y que el programa continúa abierto.",
+      "evidencia": "test_salida_anterior_se_rechaza_y_puede_reintentar; test_fechas_y_tarifas_invalidas; test_patente_duplicada_normalizada en tests/test_servicios.py",
+      "estado": "aprobado"
+    }
+  ],
+  "revision_gui": {
+    "estado": "Confirmaciones manuales de la usuaria: ventana, recaudación de ejemplo y error de formulario",
+    "notas": [
+      "La aplicación fue iniciada en Windows con Python 3.12 y --demo.",
+      "La usuaria confirmó que la ventana se abre y que Recaudación muestra $114.160 con 3 pagos.",
+      "Distribución esperada: $160 por minuto, $24.000 diarios y $90.000 mensuales.",
+      "El control automático de pythonw fue rechazado por la autorización de aplicaciones; esta confirmación visual procede de la usuaria.",
+      "La primera revisión del aviso inferior no resultó visible para la usuaria. Se añadió messagebox.showerror y se reinició conservando la base. La usuaria confirmó que ahora aparece el aviso y la aplicación sigue abierta."
+    ],
+    "evidencias": [
+      "Confirmación textual de la usuaria: «Sí, aparece y los valores coinciden».",
+      "Confirmación textual de la usuaria: «Sí, aparece y el programa sigue abierto»."
+    ],
+    "errores_formulario_confirmados": true
+  }
+}
