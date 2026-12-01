@@ -6,9 +6,9 @@ Aplicación de escritorio para registrar vehículos, ingresos, salidas y suscrip
 
 | Integrante confirmada | GitHub | Participación |
 | --- | --- | --- |
-| Isidora Valverde Santibáñez | isidoraavs | Desarrollo, pruebas y documentación del proyecto con asistencia de IA. |
+| Isidora Valverde Santibáñez | isidoraavs | Desarrollo, pruebas y documentación del proyecto. |
 
-La usuaria confirmó trabajo individual. La consigna original establece equipos de dos o tres estudiantes; la modalidad individual requiere validación del docente.
+Trabajo individual. La consigna original establece equipos de dos o tres estudiantes.
 
 Repositorio público: [isidoraavs/proyecto-programacion2-estacionamiento](https://github.com/isidoraavs/proyecto-programacion2-estacionamiento).
 
