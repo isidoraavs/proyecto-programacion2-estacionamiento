@@ -83,10 +83,26 @@ class PruebasServicio(unittest.TestCase):
 
     def test_reabrir_programa_conserva_datos(self):
         self.servicio.registrar_ingreso("ABCD12", "diaria", self.inicio)
+        self.servicio.cargar_datos_ejemplo()
+        antes = {
+            "vehiculos": self.servicio.listar_vehiculos(),
+            "presentes": self.servicio.listar_presentes(),
+            "estadias": self.servicio.historial_estadias(),
+            "suscripciones": self.servicio.listar_suscripciones(referencia=self.inicio),
+            "pagos": self.servicio.historial_pagos(),
+            "reporte": self.servicio.reporte_recaudacion(),
+        }
         self.servicio.cerrar()
         self.servicio = ServicioEstacionamiento(self.ruta)
-        self.assertEqual(self.servicio.listar_presentes()[0]["patente"], "ABCD12")
-        self.assertEqual(len(self.servicio.listar_vehiculos()), 1)
+        despues = {
+            "vehiculos": self.servicio.listar_vehiculos(),
+            "presentes": self.servicio.listar_presentes(),
+            "estadias": self.servicio.historial_estadias(),
+            "suscripciones": self.servicio.listar_suscripciones(referencia=self.inicio),
+            "pagos": self.servicio.historial_pagos(),
+            "reporte": self.servicio.reporte_recaudacion(),
+        }
+        self.assertEqual(despues, antes)
 
     def test_mensual_se_cuenta_una_vez_en_varias_estadias(self):
         self.servicio.contratar_suscripcion("ABCD12", self.inicio)
